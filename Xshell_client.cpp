@@ -1,12 +1,12 @@
 #include "Xshell_client.h"
 
-
+r
 SOCKET init(const char *_ip, short _port)
 {
 	SOCKADDR_IN remote;
 
 	WORD wVersionRequested;
-	WSADATA wsaData;    // 用于接收Wjndows Socket的结构信息的  
+	WSADATA wsaData;    // 脫脙脫脷陆脫脢脮Wjndows Socket碌脛陆谩鹿鹿脨脜脧垄碌脛  
 	wVersionRequested = MAKEWORD(1, 1);  
 	if (WSAStartup(wVersionRequested, &wsaData) != 0) {
 		exit(1);
@@ -57,4 +57,5 @@ void sending(int sock, std::string &in)
 		std::cout << "sending error..." << std::endl;
 	}
 }
+
 
