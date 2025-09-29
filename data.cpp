@@ -9,7 +9,7 @@ void data::get_msg(std::string &out)
 	out = msg;
 }
 
-void data::get_cmd_line(std::string &out)
+void data::get_cmd_line(std::string &out)raw
 {
 	out = cmd_line;
 }
