@@ -5,7 +5,7 @@ data::data()
 
 
 void data::get_msg(std::string &out)
-{
+{s
 	out = msg;
 }
 
