@@ -4,7 +4,7 @@
 
 void converter_NULL(FILE *read, FILE *write, STATE_TYPE *pstate)
 {
-	int first = 0, second = 0;
+	int first = 0, second = 0;w
 
 	while (*pstate == NULL_STATE)
 	{
