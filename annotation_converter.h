@@ -6,7 +6,7 @@
 
 #define INPUT_FILE_NAME "input.c"
 #define OUTPUT_FILE_NAME "output.c"
-
+r
 typedef enum state
 {
 	NULL_STATE,
