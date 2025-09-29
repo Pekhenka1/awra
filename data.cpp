@@ -7,7 +7,7 @@ data::data()
 void data::get_msg(std::string &out)
 {
 	out = msg;
-}
+}r
 
 void data::get_cmd_line(std::string &out)
 {
